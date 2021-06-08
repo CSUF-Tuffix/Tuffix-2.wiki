@@ -84,7 +84,7 @@ Some blocks of code should be updated once Python 3.10 is released officially to
         + Tuffix-Website: the repository that holds information regarding the Tuffix PPA filesystem and procedures
         + Tuffix.deb: the installer we'll have the students install really only should establish links to both of these things.
         + In my opinion, the installer is a small bridge for the user interface and can be foregone if complexity was not an issue
-
+- Update the certification by using `certbot renew --force-renewal`
 ## Further Goals
 
 - Automatically generated documentation, like in Java projects or [C++](https://web.stanford.edu/dept/cs_edu/cppdoc/Vector-class.html)
