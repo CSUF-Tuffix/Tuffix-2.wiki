@@ -85,3 +85,9 @@ Some blocks of code should be updated once Python 3.10 is released officially to
         + Tuffix.deb: the installer we'll have the students install really only should establish links to both of these things.
         + In my opinion, the installer is a small bridge for the user interface and can be foregone if complexity was not an issue
 
+## Further Goals
+
+- Automatically generated documentation, like in Java projects or [C++](https://web.stanford.edu/dept/cs_edu/cppdoc/Vector-class.html)
+- More streamlined unit tests because I really, truly don't know how to write proper tests
+- Phase out portions of [Michael's](https://github.com/mshafae/tuffix) repository and move towards a pure Python repository
+- Support Raspberry Pi
