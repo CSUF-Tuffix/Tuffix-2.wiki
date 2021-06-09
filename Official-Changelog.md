@@ -55,10 +55,7 @@ Some blocks of code should be updated once Python 3.10 is released officially to
     * UtilityFunctions
     * LSBParser
     * Status
-- Bug: unit tests run in alphabetical order, which to be honest makes no sense.
-    * The `__dir__` function is called, which returns a list of alphabetically sorted class functions
-    * I tried to fix this by doing something [like this](https://stackoverflow.com/a/37563580), but seems to be for Python 2.7
-    * I can dig deeper into this at a later date
+    * Keyword (checks if the packages and links are available)
 - It should be noted that whatever has been declared as a unit test has reached maturity for beta testing.
     * Other keywords such as chrome and LaTeX really don't need to be tested but since they have not made it here, they are not considered fit for consumption
 
