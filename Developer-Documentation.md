@@ -1,0 +1,72 @@
+# Documentation
+
+This section of the Wiki is dedicated to helping will contributors to the Tuffix project and is a surface level introduction to how this API works.
+Tuffix was developed to be as modular as possible, to avoid duplication of code and to make it extensible to other projects.
+Currently, this project only encompasses Debian derivatives, such as Ubuntu (primary support), Mint and Xubuntu.
+More specifically, Tuffix is theoretically supports any distributions under the `Focal Fossa` codename.
+In the future, Tuffix hopes to be more of a generalized solution for Linux setup scripts.
+Tuffix can be used in part to other major distributions, such as Arch or Gentoo.
+
+## Nomenclature
+
+### Keywords
+
+These are treated as a macro of sorts, containing helper functions and a set of packages to install to the system.
+They all derived from [AbstractKeyword base class](https://github.com/CSUF-Tuffix/Tuffix-2/blob/master/Tuffix/AbstractKeyword.py) and all must have at least an `add` and `remove` function.
+They also contain packages that can be installed via a package manager.
+Currently, Tuffix only supports `apt`, since it targets Debian derivatives.
+However, more work can be done to create a generalized package manager class to help migrate to other distributions (highly experimental and is out of the scope of this project).
+Other functions may be defined in a derived class and must be called explicitly.
+These can be individually called and be used in other scripts other than the provided `driver` code.
+
+### Commands
+
+Commands bridge the gap between the command line arguments and keywords.
+Given that a keyword is a candidate for installation, a user can invoke a command onto a keyword.
+For example, if the user wished to install the packages and everything associated with CS-240, you could use the following:
+
+```bash
+sudo python3 driver add CS240
+```
+
+And to remove this can be done using the following:
+
+```bash
+sudo python3 driver remove CS240
+```
+
+Since these commands have a predetermined "grammar", it is harder to implement these in stand alone scripts.
+However, there is an outlined instance [found here](https://github.com/CSUF-Tuffix/Tuffix-2/blob/2731081fd13fad7331738181706a0db088560296/UnitTests/BaseEditorTest.py#L18), to help create a temporary state to test the installation of commands.
+It would be recommended to use something similar to this when attempting to develop other scripts.
+
+## Testing
+
+Each component of Tuffix is put through a rigorous series of unit tests.
+To aide in the testing of Tuffix, the `runner.py` script allows you as the developer to test certain components of the project.
+For example, if you wish to send a pull request to fix an issue in [this function defined in Tuffix/Editors](https://github.com/CSUF-Tuffix/Tuffix-2/blob/2731081fd13fad7331738181706a0db088560296/Tuffix/Editors.py#L81), you are not forced to test the entire `Editors` set of tests.
+The following command would achieve the desired result:
+
+```bash
+sudo python3 runner.py --sub-component UnitTests/Editors/test_atom_editor.py
+```
+As a forewarning, all new additions to Tuffix must undergo a test of some sort.
+Untested code will not be considered for introduction to the `master` branch.
+When initiating a pull request, please provide a patch file, as it will be applied to the `devbranch`.
+Once one or more developers give the okay, your code will be integrated into the `master` branch.
+
+
+## Custom Keywords
+
+To allow for easier integration for staff and students, an experimental feature has been developed to allow for custom Keywords to be installed.
+These keywords may be defined in a `json` file with the following format:
+
+```json
+{
+    "name": "osc",
+    "instructor": "William McCarthy",
+    "packages": ["cowsay", "vim"]
+}
+```
+
+Since these are experimental, the developers of Tuffix are not directly responsible for any errors that may occur during the installation.
+If your custom keyword has been proven to work, a pull request may be made and can possibly be integrated into an incremental build.
