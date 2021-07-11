@@ -7,6 +7,26 @@ More specifically, Tuffix is theoretically supports any distributions under the 
 In the future, Tuffix hopes to be more of a generalized solution for Linux setup scripts.
 Tuffix can be used in part to other major distributions, such as Arch or Gentoo.
 
+## Getting Started
+
+To being, you first need to clone this repository and navigate to the directory containing it.
+Then run:
+```bash
+sudo pip3 install .
+```
+and this will install all dependencies for Tuffix.
+It is also a good time to note that testing can be done in conjunction with bash scripts to aide in the process.
+For example, the following script will dump all output to log files:
+```bash
+#!/usr/bin/env bash
+
+# example logger script
+exec 1> >(tee "tuffix-stdout.log")
+exec 2> >(tee "tuffix-stderr.log")
+
+sudo python3 runner.py --test "AbstractKeyword"
+```
+
 ## Nomenclature
 
 ### Keywords
@@ -49,6 +69,33 @@ The following command would achieve the desired result:
 ```bash
 sudo python3 runner.py --sub-component UnitTests/Editors/test_atom_editor.py
 ```
+
+### Options
+
+#### Testing all components
+
+```
+sudo python3 runner.py --all
+```
+
+#### Testing one component
+
+```
+sudo python3 runner.py --test "AbstractKeyword"
+```
+
+This will run all tests inside the directory `UnitTests/AbstractKeyword`
+
+#### Testing one unit test
+
+```
+sudo python3 runner.py --sub-component UnitTests/Driver/test_driver.py
+```
+
+This will only run the test located at `UnitTests/Driver/test_driver.py`
+
+### Caution
+
 As a forewarning, all new additions to Tuffix must undergo a test of some sort.
 Untested code will not be considered for introduction to the `master` branch.
 When initiating a pull request, please provide a patch file, as it will be applied to the `devbranch`.
