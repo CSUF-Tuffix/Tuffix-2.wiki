@@ -97,6 +97,11 @@ This will only run the test located at `UnitTests/Driver/test_driver.py`
 ### Caution
 
 As a forewarning, all new additions to Tuffix must undergo a test of some sort.
+It is recommended that you create a separate branch from `master` and create your solution.
+Once that's done, you can run the following command to create a patch:
+```bash
+git diff origin/master... > my_patch.patch
+```
 Untested code will not be considered for introduction to the `master` branch.
 When initiating a pull request, please provide a patch file, as it will be applied to the `devbranch`.
 Once one or more developers give the okay, your code will be integrated into the `master` branch.
@@ -117,3 +122,21 @@ These keywords may be defined in a `json` file with the following format:
 
 Since these are experimental, the developers of Tuffix are not directly responsible for any errors that may occur during the installation.
 If your custom keyword has been proven to work, a pull request may be made and can possibly be integrated into an incremental build.
+
+## Approved Personnel
+
+It is important to keep the `master` and `devbranch` branches in sync.
+To do this, you can run the following commands:
+```bash
+git checkout devbranch
+git rebase devbranch master
+git checkout master
+git push
+```
+This will bring both up to the same commit history and all references will be pushed.
+
+To apply patches to the `devbranch`, please use the following command to do so:
+
+```bash
+git apply user_submitted_patch.patch
+```
