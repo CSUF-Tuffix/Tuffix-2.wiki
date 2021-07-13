@@ -89,3 +89,6 @@ As much as I would love to have this be fully complete, there are some design ch
     ```
     * More than likely, this will be continued after the deployment of `Tuffix` and can be tracked on [my repo](https://github.com/JaredDyreson/thin-mint)
     * That project is in the process of converting from `bash` to `python`
+- Added more deps to vscode, GeneralKeyword, BaseKeyword
+- Added BazelKeyword
+- This was in part to this branch missing things from [the tuffix repo](https://github.com/mshafae/tuffix)
