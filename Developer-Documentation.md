@@ -38,6 +38,7 @@ Currently, Tuffix only supports `apt`, since it targets Debian derivatives.
 However, more work can be done to create a generalized package manager class to help migrate to other distributions (highly experimental and is out of the scope of this project).
 Other functions may be defined in a derived class and must be called explicitly.
 These can be individually called and be used in other scripts other than the provided `driver` code.
+Please see the section labeled `Keywords` for further documentation.
 
 ### Commands
 
@@ -140,3 +141,34 @@ To apply patches to the `devbranch`, please use the following command to do so:
 ```bash
 git apply user_submitted_patch.patch
 ```
+
+## Keywords
+
+### Optional class attributes
+
+These classes also have support for extensibility's which are the following:
+
+#### link_dictionary: 
+
+A dictionary that have LinkPacket objects as values with an associated name. 
+If your function requires external dependencies on the web, it is highly recommended to use this structure. 
+The links included here will also be supported in unit tests to ensure they are reachable.
+If your keyword requires installing an external GPG key, please have the dictionary key conform to the following regular expression: `.*GPG.*`.
+Here is an example of the following:
+
+```python
+self.link_dictionary = {
+    "ATOM_GPG_URL": LinkPacket(
+        link="https://packagecloud.io/AtomEditor/atom/gpgkey",
+        is_git=False)
+}
+```
+
+#### repo_payload
+
+This attribute is a `str` representation of the Debian source listing, which can be read up on [here](https://manpages.ubuntu.com/manpages/xenial/man5/sources.list.5.html).
+An example of such listing is in the following format:
+```
+deb http://us.archive.ubuntu.com/ubuntu trusty main restricted
+```
+Here we can add external sources that have not been included in the original `sources.list`
