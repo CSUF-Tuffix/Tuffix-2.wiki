@@ -31,3 +31,14 @@ Use the file explorer to navigate to the *Downloads* folder. Double-click the fi
 ## Step 6: Install Additional Keywords
 
 ## Step 7: Join Slack Channel
+
+## Frequently Asked Questions (FAQ)
+
+### Why do I need to do this?
+
+### Can I install a virtual machine (VM) instead of natively?
+
+### Can I use a different version of Ubuntu?
+
+### Can I use a different Linux distribution?
+
