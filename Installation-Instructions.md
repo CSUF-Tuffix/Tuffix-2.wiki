@@ -38,9 +38,9 @@ Installing Ubuntu will erase all pre-existing operating systems (i.e. Windows), 
 
 ## Step 2: GitHub Username
 
-You need to have a [GitHub](https://github.com/) account in order to complete Tuffix-based assignments. The installation process will ask for your GitHub username and password in a later step.
+You need to have a [GitHub](https://github.com/) account in order to complete Tuffix-based assignments. The installation process will ask for your GitHub username and email in a later step.
 
-If you do not already have a GitHub account, create one now. You may want to use this account to share your work portfolio with potential employers, so we suggest that you use a professional username. Make note of your username and password.
+If you do not already have a GitHub account, create one now. You may want to use this account to share your work portfolio with potential employers, so we suggest that you use a professional username. Make note of your GitHub username and email.
 
 ## Step 3: Install `tuffix` Program from .deb File
 
@@ -93,13 +93,43 @@ In the terminal, enter
 $ sudo tuffix init
 ```
 
-When prompted, fill in your GitHub username and GitHub password.
+When prompted, fill in your Ubuntu password and the email associated with your GitHub account. (As a security measure, passwords do not appear when you type them.) If you make a typing error, you can type CTRL-C to cancel `tuffix init`, then run the command again. The
+```
+[INFO] Tuffix init succeeded
+```
+message indicates that this step worked.
 
-
+![Screenshot showing the `tuffix init` command.](https://github.com/CSUF-Tuffix/Tuffix-2/raw/master/images/TuffixInit.png)
 
 ## Step 6: `tuffix status`
 
+The `tuffix status` command prints out information about your Ubuntu and Tuffix setup. The most important piece of output is the green "Status succeeded" message at the bottom.
+
+![Screenshot showing the output of the `tuffix status` command.](https://github.com/CSUF-Tuffix/Tuffix-2/raw/master/images/TuffixStatus.png) 
+
+If `tuffix status` does not show a green "Status succeeded" message, then there is a problem with your setup that may interfere with class assignments. For example, you could be running an operating system other than Ubuntu 20.04. If `tuffix status` failed, solve the issue before proceeding. If you need help, visit the Slack channel.
+
+You may be asked to demonstrate the green "Status succeeded" message as part of a class assignment.
+
 ## Step 7: Install Additional Keywords
+
+Tuffix software is bundled into *keywords*. For instance, the `base` keyword contains the C++ programming tools that are used in CPSC 120, 121, and 131. You should certainly add `base`, and you may want to add additional keywords.
+
+The pattern for a command that adds a keyword is
+```
+$ sudo tuffix add <keyword>
+```
+where `<keyword>` is replaced with the name of the package.
+
+So to add `base`, enter the following command:
+```
+$ sudo tuffix add base
+```
+This step will produce a lot of output and take a few minutes.
+
+![Screenshot showing the command "sudo tuffix add base" about to be executed.](https://github.com/CSUF-Tuffix/Tuffix-2/raw/master/images/AddBase.png)
+
+
 
 ## Step 8: Join Slack Channel
 
