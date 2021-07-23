@@ -125,13 +125,31 @@ So to add `base`, enter the following command:
 ```
 $ sudo tuffix add base
 ```
-This step will produce a lot of output and take a few minutes.
 
 ![Screenshot showing the command "sudo tuffix add base" about to be executed.](https://github.com/CSUF-Tuffix/Tuffix-2/raw/master/images/AddBase.png)
 
+This step will produce a lot of output and take a few minutes.
 
+![Screenshot showing that `sudo tuffix add base` has finished.](https://github.com/CSUF-Tuffix/Tuffix-2/raw/master/images/AddBaseFinished.png)
+
+To confirm that `base` was added, run
+```
+$ tuffix installed
+```
+
+`tuffix installed` lists the names of all keywords that are added. If it prints out `base`, then `base` is added. 
+
+[https://github.com/CSUF-Tuffix/Tuffix-2/raw/master/images/TuffixInstalled.png](Screenshot showing the output of `tuffix installed`, which includes "base".)
+
+You may need to add additional keywords at this point. `tuffix list` prints out a list of all available keywords. For example, if you are in CPSC 481 then your instructor may expect you to install the `C481` keyword.
 
 ## Step 8: Join Slack Channel
+
+If you haven't already joined the Slack channel, now is a good time to do so.
+
+It's a good idea to have this set up before you run into trouble, so that if you do, you'll have an easy time finding help.
+
+Once you're in there, pay it forward! Help answer your fellow students' questions.
 
 ## Frequently Asked Questions (FAQ)
 
