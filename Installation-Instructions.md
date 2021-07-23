@@ -40,7 +40,9 @@ Installing Ubuntu will erase all pre-existing operating systems (i.e. Windows), 
 
 On your Ubuntu computer, use the web browser (Firefox) to navigate to this website: [tuffix.xyz](https://www.tuffix.xyz/)
 
-Scroll to the bottom, click the blue **Download** button, and choose *Save*. (Open will not work.)
+Scroll to the bottom, click the blue **Download** button, and choose **Save**. (Open will not work.)
+
+
 
 Use the file explorer to navigate to the **Downloads** folder. Double-click the file `Tuffix_1.0_2_x86_64.deb` that was just downloaded. This will open the Software Install app (this may take a moment). Click the green **Install** button, and wait for it to finish (this may take a moment).
 
