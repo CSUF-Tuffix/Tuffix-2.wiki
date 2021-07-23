@@ -139,7 +139,7 @@ $ tuffix installed
 
 `tuffix installed` lists the names of all keywords that are added. If it prints out `base`, then `base` is added. 
 
-[https://github.com/CSUF-Tuffix/Tuffix-2/raw/master/images/TuffixInstalled.png](Screenshot showing the output of `tuffix installed`, which includes "base".)
+![https://github.com/CSUF-Tuffix/Tuffix-2/raw/master/images/TuffixInstalled.png](Screenshot showing the output of `tuffix installed`, which includes "base".)
 
 You may need to add additional keywords at this point. `tuffix list` prints out a list of all available keywords. For example, if you are in CPSC 481 then your instructor may expect you to install the `C481` keyword.
 
