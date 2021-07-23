@@ -6,7 +6,6 @@ Tuffix is a command-line [software configuration management](https://en.wikipedi
 
 ## Where to Get Help
 
-
 Anyone using Tuffix (students, instructors, developers) should join the
 [CSUF TUFFIX](https://csuf-tuffix.slack.com)
 slack workspace at
@@ -39,7 +38,7 @@ Installing Ubuntu will erase all pre-existing operating systems (i.e. Windows), 
 
 ## Step 2: Install `tuffix` Program from .deb File
 
-On your Ubuntu computer, use the web browser (Firefox) to navigate to this website:[tuffix.xyz](https://www.tuffix.xyz/)
+On your Ubuntu computer, use the web browser (Firefox) to navigate to this website: [tuffix.xyz](https://www.tuffix.xyz/)
 
 Scroll to the bottom, click the blue **Download** button, and choose *Save*. (Open will not work.)
 
