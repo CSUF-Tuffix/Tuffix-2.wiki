@@ -155,9 +155,28 @@ Once you're in there, pay it forward! Help answer your fellow students' question
 
 ### Why do I need to do this?
 
+Many CPSC courses involve programming. In order for learning to work, it needs to be possible for instructors, students, and peers to share code with each other and have the code work consistently for everyone. If this is not the case, then it becomes impossible for students to follow class instructions, and for instructors to provide assignments, help, feedback, and grades.
+
+CSUF's introductory programming sequence uses the C++ programming language which is not a ["write once, run anywhere"](https://en.wikipedia.org/wiki/Write_once,_run_anywhere) language. That means that C++ code may behave very differently on disparate platforms such as Windows, Linux, and MacOS. In the past we tried letting everyone pick their own platform, but there were many unfortunate cases of students creating code that worked on their own computer, but did not work on the grader's computer, corresponding to a surprising "F" grade. Also, instructors strive to incorporate relevant elements such as multimedia into class assignments, but that involves installing third-party libraries, which some students find difficult.
+
+To solve these problems, we use this "Tuffix" environment that works identically for everyone, and the `tuffix` tool that automates adding and removing libraries.
+
 ### Can I install a virtual machine (VM) instead of natively?
+
+No. We need you to have a computer that works reliably for your studies. We want you to be empowered to express yourself through programming and computer science, and that depends on having a development environment at hand.
+
+VMs are slower than native installs, especially on the kinds of computers available to most students, which creates unnecessary frustration (i.e. with less than 8 GB RAM). Features like USB drives and 3D graphics are difficult to get working on VMs. In the past, we supported VMs, but the vast majority of problems in the Slack channel related to technical problems with VMs (e.g. host OS video drivers), and there was inadequate interest in helping people solve these problems.
+
+If you run a VM instead of a native install we will not be able to help you with troubleshooting.
 
 ### Can I use a different version of Ubuntu?
 
+No. The `tuffix` program installs specific Ubuntu package names, and class assignments are designed to work with the specific software versions that ship with Ubuntu 20.04. Package names and software versions change between Ubuntu releases. So if you use a different version, you may find that the `tuffix` program, or class assignments, do not work properly.
+
+If you run a different version of Ubuntu we will not be able to help you with troubleshooting.
+
 ### Can I use a different Linux distribution?
 
+No. The `tuffix` program uses Ubuntu's `apt` tools to manage software, and is written to work with the specific package names used by Ubuntu. Class assignments are designed to work with the specific software versions that ship with Ubuntu.
+
+If you run a Linux distribution aside from Ubuntu, we will not be able to help you with troubleshooting.
