@@ -6,6 +6,29 @@ Tuffix is a command-line [software configuration management](https://en.wikipedi
 
 ## Where to Get Help
 
+
+Anyone using Tuffix (students, instructors, developers) should join the
+[CSUF TUFFIX](https://csuf-tuffix.slack.com)
+slack workspace at
+[https://csuf-tuffix.slack.com](https://csuf-tuffix.slack.com).
+
+Please use the appropriate channel within the workspace:
+
+* `#general`: Troubleshooting installing and using Tuffix. This is
+  usually the right place for students to ask questions. Open to
+  anyone with a CSUF account.
+  
+* `#instructors`: Troubleshooting instructor's issues, such as setting
+  up classes or assignments with Tuffix. This is only open to CSUF
+  instructors. If you are a CSUF instructor, please ask a Slack
+  workspace admin to invite you to the `#instructors` channel.
+
+* `#developers`: Creating and maintaining the Tuffix system. This is
+  only open to people who are actively contributing to the Tuffix
+  project (mostly instructors). If you are interested in being a
+  developer, please ask a Slack workspace admin, or current developer,
+  to invite you to the `#developers` channel.
+
 ## Step 1: Ubuntu 20.04 LTS
 
 As a policy, Tuffix targets the current Ubuntu LTS version. As of this writing, the current Ubuntu LTS version is 20.04. Interim releases are supported (20.04.1, 20.04.2, etc.). We plan to eventually change our target to the next LTS release some after it is finished in 2022.
