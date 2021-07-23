@@ -36,34 +36,72 @@ Before you can install Tuffix, you need to install Ubuntu 20.04 on a computer. T
 
 Installing Ubuntu will erase all pre-existing operating systems (i.e. Windows), applications, and files, so you should install Ubuntu on a computer that is dedicated to this purpose. A good option is a hand-me-down laptop that no one is using; these are abundant. If you wish to purchase a laptop, [refurbished ThinkPad L-series, E-series, and T-series](https://www.lenovo.com/us/en/outletus/laptops/c/LAPTOPS?q=%3Aprice-asc%3AfacetSys-Brand%3AThink%3AfacetSys-OperatingSystem%3AWindows+10%3AfacetSys-OperatingSystem%3ALinux+Ubuntu-English&uq=&text=#) work well with Ubuntu. Another option is to [request a loaner laptop through the CSUF Dean of Students](https://apps.fullerton.edu/coviddevicerequest/Request.aspx). These loaner laptops are available free of charge for a semester at a time.
 
-## Step 2: Install `tuffix` Program from .deb File
+## Step 2: GitHub Username
+
+You need to have a [GitHub](https://github.com/) account in order to complete Tuffix-based assignments. The installation process will ask for your GitHub username and password in a later step.
+
+If you do not already have a GitHub account, create one now. You may want to use this account to share your work portfolio with potential employers, so we suggest that you use a professional username. Make note of your username and password.
+
+## Step 3: Install `tuffix` Program from .deb File
 
 On your Ubuntu computer, use the web browser (Firefox) to navigate to this website: [tuffix.xyz](https://www.tuffix.xyz/)
 
-Scroll to the bottom, click the blue **Download** button, and choose **Save**. (Open will not work.)
+Scroll to the bottom, click the blue **Download** button, and choose **Save File**. (Open will not work.)
 
 ![Screenshot of tuffix.xyz with an arrow pointing to the Download button.](https://github.com/CSUF-Tuffix/Tuffix-2/raw/master/images/SaveDeb.png)
 
-Use the file explorer to navigate to the **Downloads** folder. Double-click the file `Tuffix_1.0_2_x86_64.deb` that was just downloaded. This will open the Software Install app (this may take a moment). Click the green **Install** button, and wait for it to finish (this may take a moment).
+![Screenshot of the browser with an arrow to the Save File and OK buttons.](https://github.com/CSUF-Tuffix/Tuffix-2/raw/master/images/SaveFile.png)
 
-## Step 3: Check That `tuffix` Was Installed
+Use the file explorer to navigate to the **Downloads** folder. Double-click the file `Tuffix_1.0_3_x86_64.deb` that was just downloaded.
 
-Start the **Terminal** app: press the Windows button or click the 3x3 grid of white dots in the bottom-left corner; type "terminal"; and press enter or click on the black Terminal icon.
+![Screenshot of the Ubuntu file manager in the Downloads folder.](https://github.com/CSUF-Tuffix/Tuffix-2/raw/master/images/Downloads.png)
+
+This will open the Software Install app (this may take a moment). Click the green **Install** button, and wait for it to finish (this may take a moment).
+
+![Screenshot of the Ubuntu software installer with an arrow pointing to the Install button.](https://github.com/CSUF-Tuffix/Tuffix-2/raw/master/images/SoftwareInstaller.png)
+
+After the package has finished installing, the green Install button will change to a red Remove button. This indicates that the package is installed.
+
+![Screenshot of the software installer after the tuffix package was succesfully installed.](https://github.com/CSUF-Tuffix/Tuffix-2/raw/master/images/Installed.png)
+
+## Step 4: Check That `tuffix` Was Installed
+
+Start the **Terminal** app: press the Windows button or click the 3x3 grid of white dots in the bottom-left corner;
+
+![Screenshot of an arrow pointing to the Ubuntu start button.](https://github.com/CSUF-Tuffix/Tuffix-2/raw/master/images/StartButton.png)
+
+type "terminal"; and press enter or click on the black Terminal icon.
+
+![Screenshot showing the Terminal app being started on Ubuntu.](https://github.com/CSUF-Tuffix/Tuffix-2/raw/master/images/StartTerminal.png)
 
 In the terminal window, type the command
 
 ```
 $ tuffix
 ```
-(That notation means that you type in t, u, f, f, i, x, Enter. The `$` symbol denotes the beginning of the text that you type.)
+(That notation means that you type in t, u, f, f, i, x, Enter. The `$` symbol denotes the beginning of the text that you type.) You should see some usage information printed out in the terminal.
 
-## Step 4: `tuffix init`
+![Screenshot showing the tuffix usage information in the Terminal.](https://github.com/CSUF-Tuffix/Tuffix-2/raw/master/images/TuffixOutput.png)
 
-## Step 5: `tuffix status`
+## Step 5: `tuffix init`
 
-## Step 6: Install Additional Keywords
+The `tuffix init` command saves your tuffix and git configuration into files, so that they will work properly. You need to `tuffix init` so that the `tuffix` and `git` commands can work properly.
 
-## Step 7: Join Slack Channel
+In the terminal, enter
+
+```
+$ sudo tuffix init
+```
+
+When prompted, fill in your GitHub username and GitHub password.
+
+
+
+## Step 6: `tuffix status`
+
+## Step 7: Install Additional Keywords
+
+## Step 8: Join Slack Channel
 
 ## Frequently Asked Questions (FAQ)
 
