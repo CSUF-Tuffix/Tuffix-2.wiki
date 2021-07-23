@@ -1,1 +1,1 @@
-Welcome to the Tuffix-Lib wiki!
+Welcome to the Tuffix wiki!
