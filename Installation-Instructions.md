@@ -147,7 +147,7 @@ You may need to add additional keywords at this point. `tuffix list` prints out 
 
 If you haven't already joined the Slack channel, now is a good time to do so.
 
-It's a good idea to have this set up before you run into trouble, so that if you do, you'll have an easy time finding help.
+It's a good idea to set this up before you run into trouble, so that if you do, you'll have an easy time finding help.
 
 Once you're in there, pay it forward! Help answer your fellow students' questions.
 
