@@ -30,7 +30,7 @@ Please use the appropriate channel within the workspace:
 
 ## Step 1: Ubuntu 20.04 LTS
 
-As a policy, Tuffix targets the current Ubuntu LTS version. As of this writing, the current Ubuntu LTS version is 20.04. Interim releases are supported (20.04.1, 20.04.2, etc.). We plan to eventually change our target to the next LTS release some after it is finished in 2022.
+As a policy, Tuffix targets the current Ubuntu LTS version. As of this writing, the current Ubuntu LTS version is 20.04. Interim releases are supported (20.04.1, 20.04.2, etc.). We plan to eventually change our target to Ubuntu 22.04 after 22.04 is released in 2022.
 
 Before you can install Tuffix, you need to install Ubuntu 20.04 on a computer. This process is explained in the written [Ubuntu Installation Guide](https://help.ubuntu.com/lts/installation-guide/amd64/index.html), and many videos, [for example this one](https://youtu.be/vt5Lu_ltPkU).
 
