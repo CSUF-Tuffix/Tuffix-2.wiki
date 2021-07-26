@@ -180,3 +180,13 @@ If you run a different version of Ubuntu we will not be able to help you with tr
 No. The `tuffix` program uses Ubuntu's `apt` tools to manage software, and is written to work with the specific package names used by Ubuntu. Class assignments are designed to work with the specific software versions that ship with Ubuntu.
 
 If you run a Linux distribution aside from Ubuntu, we will not be able to help you with troubleshooting.
+
+### Can I keep using an older version of Tuffix?
+
+Tuffix-2 requires two things: 1) Ubuntu 20.04, and 2) native install.
+
+Tuffix-1 2020 release uses Ubuntu 20.04 and came as either a native install or a VM. If you have a 2020 release native install, you may follow these instructions to install the `tuffix` package. Or, you may choose to reinstall Ubuntu 20.04 to start fresh. A 2020 release VM will not work.
+
+Tuffix-1 releases older than 2020 use older Ubuntu versions and will not work.
+
+
