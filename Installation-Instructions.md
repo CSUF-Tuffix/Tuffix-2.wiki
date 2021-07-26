@@ -185,8 +185,9 @@ If you run a Linux distribution aside from Ubuntu, we will not be able to help y
 
 Tuffix-2 requires two things: 1) Ubuntu 20.04, and 2) native install.
 
-Tuffix-1 2020 release uses Ubuntu 20.04 and came as either a native install or a VM. If you have a 2020 release native install, you may follow these instructions to install the `tuffix` package. Or, you may choose to reinstall Ubuntu 20.04 to start fresh. A 2020 release VM will not work.
+Tuffix-1 2020 release used Ubuntu 20.04 and came as either a native install or a VM. If you have a 2020 release native install, you may follow these instructions to install the `tuffix` package. Or, you may choose to reinstall Ubuntu 20.04 to start fresh. A 2020 release VM will not work.
 
-Tuffix-1 releases older than 2020 use older Ubuntu versions and will not work.
+Tuffix-1 releases older than 2020 used older Ubuntu versions and will not work.
 
+If you are unsure of which Ubuntu version you have, follow the tutorial [How to Check your Ubuntu Version](https://linuxize.com/post/how-to-check-your-ubuntu-version/).
 
