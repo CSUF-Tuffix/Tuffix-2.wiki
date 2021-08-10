@@ -172,3 +172,13 @@ An example of such listing is in the following format:
 deb http://us.archive.ubuntu.com/ubuntu trusty main restricted
 ```
 Here we can add external sources that have not been included in the original `sources.list`
+
+
+## Extraneous Information
+
+Ubuntu loves to give you a pop-up every time Python throws an exception, which is super lovely and amazing.
+If you don't like these alerts (like me), you can disable them via the following command:
+
+```bash
+sudo systemctl disable apport
+```
