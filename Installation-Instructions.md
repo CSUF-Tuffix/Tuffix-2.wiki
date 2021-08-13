@@ -103,7 +103,7 @@ message indicates that this step worked.
 
 ## Step 6: `tuffix status`
 
-The `tuffix status` command prints out information about your Ubuntu and Tuffix setup. The most important piece of output is the green "Status succeeded" message at the bottom.
+The `tuffix status` command prints out information about your Ubuntu and Tuffix setup. The most important piece of output is the green "Status succeeded" message at the bottom. You may need to click the **maximize** button in the top-right corner of the terminal window in order to see all of the output.
 
 ![Screenshot showing the output of the `tuffix status` command.](https://github.com/CSUF-Tuffix/Tuffix-2/raw/master/images/TuffixStatus.png) 
 
