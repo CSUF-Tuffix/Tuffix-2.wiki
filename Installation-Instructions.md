@@ -52,9 +52,13 @@ Scroll to the bottom, click the blue **Download** button, and choose **Save File
 
 ![Screenshot of the browser with an arrow to the Save File and OK buttons.](https://github.com/CSUF-Tuffix/Tuffix-2/raw/master/images/SaveFile.png)
 
-Use the file explorer to navigate to the **Downloads** folder. Double-click the file `Tuffix_1.0_3_x86_64.deb` that was just downloaded.
+Use the file explorer to navigate to the **Downloads** folder.
 
-![Screenshot of the Ubuntu file manager in the Downloads folder.](https://github.com/CSUF-Tuffix/Tuffix-2/raw/master/images/Downloads.png)
+![Screenshot of the Ubuntu file manager in the home folder.](https://github.com/CSUF-Tuffix/Tuffix-2/raw/master/images/Downloads.png)
+
+Double-click the file  `Tuffix_1.0_4_x86_64.deb` that was just downloaded.
+
+![Screenshot of the Ubuntu file manager in the Downloads folder.](https://github.com/CSUF-Tuffix/Tuffix-2/raw/master/images/DownloadsOpened.png)
 
 This will open the Software Install app (this may take a moment). Click the green **Install** button, and wait for it to finish (this may take a moment).
 
