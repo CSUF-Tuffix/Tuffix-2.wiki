@@ -62,9 +62,11 @@ If you are asked to authenticate, enter your Ubuntu user password (the one you s
 
 ![Screenshot of the Ubuntu file manager in the Downloads folder.](https://github.com/CSUF-Tuffix/Tuffix-2/raw/master/images/AuthenticationRequired.png)
 
-This will open the Software Install app (this may take a moment). Click the green **Install** button, and wait for it to finish (this may take a moment).
+The Software Install app will open (it may take a couple minutes). Click the green **Install** button.
 
-![Screenshot of the Ubuntu software installer with an arrow pointing to the Install button.](https://github.com/CSUF-Tuffix/Tuffix-2/raw/master/images/SoftwareInstaller.png)
+Wait for the package to finish installing (it may take a few minutes).
+
+![Screenshot of the Ubuntu software installer with an arrow pointing to the Install button.](https://github.com/CSUF-Tuffix/Tuffix-2/raw/master/images/InstallingDeb.png)
 
 After the package has finished installing, the green Install button will change to a red Remove button. This indicates that the package is installed.
 
