@@ -58,7 +58,9 @@ Use the file explorer to navigate to the **Downloads** folder.
 
 Double-click the file  `Tuffix_1.0_4_x86_64.deb` that was just downloaded.
 
-![Screenshot of the Ubuntu file manager in the Downloads folder.](https://github.com/CSUF-Tuffix/Tuffix-2/raw/master/images/DownloadsOpened.png)
+If you are asked to authenticate, enter your Ubuntu user password (the one you set while installing Ubuntu).
+
+![Screenshot of the Ubuntu file manager in the Downloads folder.](https://github.com/CSUF-Tuffix/Tuffix-2/raw/master/images/AuthenticationRequired.png)
 
 This will open the Software Install app (this may take a moment). Click the green **Install** button, and wait for it to finish (this may take a moment).
 
