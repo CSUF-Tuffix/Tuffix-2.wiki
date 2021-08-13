@@ -74,13 +74,13 @@ After the package has finished installing, the green Install button will change 
 
 ## Step 4: Check That `tuffix` Was Installed
 
-Start the **Terminal** app: press the Windows button or click the 3x3 grid of white dots in the bottom-left corner;
-
-![Screenshot of an arrow pointing to the Ubuntu start button.](https://github.com/CSUF-Tuffix/Tuffix-2/raw/master/images/StartButton.png)
-
-type "terminal"; and press enter or click on the black Terminal icon.
+Start the **Terminal** app: press the Windows button or click the 3x3 grid of white dots in the bottom-left corner; type "terminal"; and press enter or click on the black Terminal icon.
 
 ![Screenshot showing the Terminal app being started on Ubuntu.](https://github.com/CSUF-Tuffix/Tuffix-2/raw/master/images/StartTerminal.png)
+
+A terminal window will open.
+
+![Screenshot of a blank terminal window.](https://github.com/CSUF-Tuffix/Tuffix-2/raw/master/images/BlankTerminal.png)
 
 In the terminal window, type the command
 
