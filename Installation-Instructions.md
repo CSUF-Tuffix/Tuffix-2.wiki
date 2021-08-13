@@ -60,13 +60,13 @@ Double-click the file  `Tuffix_1.0_4_x86_64.deb` that was just downloaded.
 
 If you are asked to authenticate, enter your Ubuntu user password (the one you set while installing Ubuntu).
 
-![Screenshot of the Ubuntu file manager in the Downloads folder.](https://github.com/CSUF-Tuffix/Tuffix-2/raw/master/images/AuthenticationRequired.png)
+![Screenshot of the Ubuntu authentication dialog box.](https://github.com/CSUF-Tuffix/Tuffix-2/raw/master/images/AuthenticationRequired.png)
 
 The Software Install app will open (it may take a couple minutes). Click the green **Install** button.
 
 Wait for the package to finish installing (it may take a few minutes).
 
-![Screenshot of the Ubuntu software installer with an arrow pointing to the Install button.](https://github.com/CSUF-Tuffix/Tuffix-2/raw/master/images/InstallingDeb.png)
+![Screenshot of the Ubuntu software installer with an "Installing 42%" message.](https://github.com/CSUF-Tuffix/Tuffix-2/raw/master/images/InstallingDeb.png)
 
 After the package has finished installing, the green Install button will change to a red Remove button. This indicates that the package is installed.
 
